@@ -14,8 +14,9 @@ If you want to change the default project template, you just need to do it in "c
 
 ## Create features
 When you are creating a new project, in "Specific objectives", you can use ```/``` to go to bellow line and ```-``` to go to bellow line with indentation<br>
-Example: ```this/is a-example/test``` will look like this
+Example: ```this/is an-example-foo/test``` will look like this
 - [ ] this
-- [ ] is a
+- [ ] is an
     - [ ] example
+    - [ ] foo
 - [ ] test
