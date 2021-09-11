@@ -11,3 +11,11 @@ If you want to use this project outside the project folder, you need to follow s
 
 ## Change project default template
 If you want to change the default project template, you just need to do it in "create.rb", inside ```File.open``` block. If you have to add more variables, do it before ```File.open``` block.
+
+## Create features
+When you are creating a new project, in "Specific objectives", you can use ```/``` to go to bellow line and ```-``` to go to bellow line with indentation<br>
+Example: ```this/is a-example/test``` will look like this
+- [ ] this
+- [ ] is a
+    - [ ] example
+- [ ] test
