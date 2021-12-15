@@ -1,12 +1,12 @@
-This project have some features.
+This project has some features.
 
 ## Translation
-If you are a english speaker, you can change ```lang``` variable inside the ruby files to "en", so the things will be showed in english. If you want to add you own language, you can add a new one in ```dictonary``` variable. This changes project default template language too.
+If you are an english speaker you can change ```lang``` variable inside the ruby files to "en", so the language will change to english. If you want to add you own language, you can add a new one in ```dictonary``` variable.
 
-## Use it outside the project folder
+## Use it outside project's folder
 If you want to use this project outside the project folder, you need to follow some few steps:
 - Add "projeto.cmd" to your PATH environment variable
-- Change ```projetoPath``` variable inside "projeto.cmd"; Be sure to pass a full path, not a relative path.
+- Change ```projetoPath``` variable inside "projeto.cmd" (Be sure to pass a full path, not a relative path)
 - [Optional] change "projeto.cmd" filename to anything you want
 
 ## Change project default template
